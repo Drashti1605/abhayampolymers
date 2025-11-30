@@ -1,0 +1,256 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Business meeting in a modern office",
+      "imageUrl": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxidXNpbmVzcyUyMG9mZmljZXxlbnwwfHx8fDE3NjM3NzkwODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business office"
+    },
+    {
+      "id": "service1",
+      "description": "Charts and graphs on a screen",
+      "imageUrl": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkYXRhJTIwYW5hbHl0aWNzfGVufDB8fHx8MTc2Mzg3MzA2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data analytics"
+    },
+    {
+      "id": "service2",
+      "description": "Chess board representing strategy",
+      "imageUrl": "https://images.unsplash.com/photo-1763461092785-816bddca2ee1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdHJhdGVneSUyMGdhbWV8ZW58MHx8fHwxNzYzNzgwOTc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "strategy game"
+    },
+    {
+      "id": "service3",
+      "description": "Team of people collaborating",
+      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NjM4NDY4NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team collaboration"
+    },
+    {
+      "id": "service4",
+      "description": "A secure lock",
+      "imageUrl": "https://images.unsplash.com/photo-1763370356177-ea27caf4d485?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZWN1cml0eSUyMGxvY2t8ZW58MHx8fHwxNzYzODMxMDEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "security lock"
+    },
+    {
+      "id": "service5",
+      "description": "Abstract technology background",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80",
+      "imageHint": "digital technology"
+    },
+    {
+      "id": "service6",
+      "description": "Robot hand and human hand touching",
+      "imageUrl": "https://images.unsplash.com/photo-1581092921539-a0a990a438c8?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80",
+      "imageHint": "AI technology"
+    },
+    {
+      "id": "team1",
+      "description": "Professional woman smiling",
+      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjM4NTkzODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "team2",
+      "description": "Professional man smiling",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1573603867003-89f5fd7a7576?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZmVzc2lvbmFsJTIwbWFufGVufDB8fHx8MTc2Mzg4MDEyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "team3",
+      "description": "Creative person in a studio",
+      "imageUrl": "https://images.unsplash.com/photo-1680177761664-0f37ced6e79c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjcmVhdGl2ZSUyMHBlcnNvbnxlbnwwfHx8fDE3NjM3Nzc1ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative person"
+    },
+    {
+      "id": "team4",
+      "description": "Marketing professional at a desk",
+      "imageUrl": "https://images.unsplash.com/photo-1709715357564-ab64e091ead9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXJrZXRpbmclMjBwcm9mZXNzaW9uYWx8ZW58MHx8fHwxNzYzODg4MjUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marketing professional"
+    },
+    {
+      "id": "testimonial1",
+      "description": "Happy female client",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHdvbWFufGVufDB8fHx8MTc2MzgwOTE3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy woman"
+    },
+    {
+      "id": "testimonial2",
+      "description": "Happy male client",
+      "imageUrl": "https://images.unsplash.com/photo-1656338997878-279d71d48f6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYXBweSUyMG1hbnxlbnwwfHx8fDE3NjM4Njg1ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy man"
+    },
+    {
+      "id": "testimonial3",
+      "description": "Happy female client profile",
+      "imageUrl": "https://images.unsplash.com/photo-1502323777036-f29e3972d82f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9maWxlJTIwd29tYW58ZW58MHx8fHwxNzYzODg4MjUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "profile woman"
+    },
+    {
+      "id": "blog1",
+      "description": "Abstract data visualization",
+      "imageUrl": "https://images.unsplash.com/photo-1542744173-05336fcc7ad4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGF0YSUyMHZpc3VhbGl6YXRpb258ZW58MHx8fHwxNzYzODc5MjczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "gallery1",
+      "description": "A team brainstorming in a modern office with sticky notes on a glass wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1620325867502-221cfb5faa5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvZmZpY2UlMjBicmFpbnN0b3JtfGVufDB8fHx8MTc2Mzg4ODUxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office brainstorm"
+    },
+    {
+      "id": "gallery2",
+      "description": "A presenter engaging with attendees during a client workshop.",
+      "imageUrl": "https://images.unsplash.com/photo-1734535677994-1418118175ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjbGllbnQlMjB3b3Jrc2hvcHxlbnwwfHx8fDE3NjM4ODg1MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "client workshop"
+    },
+    {
+      "id": "gallery3",
+      "description": "A close-up of a screen displaying complex data charts and graphs.",
+      "imageUrl": "https://images.unsplash.com/photo-1758691736545-5c33b6255dca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkYXRhJTIwaW5zaWdodHN8ZW58MHx8fHwxNzYzODg4NTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data insights"
+    },
+    {
+      "id": "gallery4",
+      "description": "A diverse team collaborating around a table with laptops and documents.",
+      "imageUrl": "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NjM4NDY4NTh8MA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "team collaboration"
+    },
+    {
+      "id": "gallery5",
+      "description": "A group of people celebrating a successful project launch with confetti.",
+      "imageUrl": "https://images.unsplash.com/photo-1761947951850-2468e28ffecc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9qZWN0JTIwbGF1bmNofGVufDB8fHx8MTc2Mzg4ODUxNnww&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "project launch"
+    },
+    {
+      "id": "gallery6",
+      "description": "A visual representation of a growth strategy with an upward trending arrow.",
+      "imageUrl": "https://images.unsplash.com/photo-1710360798685-c7a46e12a36e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxncm93dGglMjBzdHJhdGVneXxlbnwwfHx8fDE3NjM4ODg1MTZ8MA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "growth strategy"
+    },
+    {
+      "id": "product-ppr-ball-valve",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517283149/CM/GQ/RY/3857361/gggg-500x500.jpg",
+      "description": "A green PPR ball valve with a red handle.",
+      "imageHint": "PPR valve"
+    },
+    {
+      "id": "product-pvc-solid-ball-valve-2-inch",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517111272/TG/ML/TG/3857361/1000188213-500x500.jpeg",
+      "description": "A 2-inch PVC solid ball valve with a blue handle.",
+      "imageHint": "PVC valve"
+    },
+    {
+      "id": "product-pvc-solid-ball-valve-2-inch-alt1",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517111435/RY/QU/GB/3857361/1000188213-500x500.jpg",
+      "description": "A 2-inch PVC solid ball valve with a blue handle.",
+      "imageHint": "PVC valve"
+    },
+    {
+      "id": "product-pvc-solid-ball-valve-2-inch-alt2",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517130564/HN/HM/FW/3857361/2-inch-u-pvc-ball-valve-500x500.jpg",
+      "description": "A 2-inch PVC solid ball valve with a blue handle.",
+      "imageHint": "PVC valve"
+    },
+    {
+      "id": "product-pvc-solid-ball-valve-1-inch",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517106985/JV/AN/VU/3857361/1000188203-1000x1000.jpg",
+      "description": "A 1-inch PVC solid ball valve with a red handle.",
+      "imageHint": "PVC valve"
+    },
+    {
+      "id": "product-georg-fischer-ball-valve",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517108196/QK/NA/CX/3857361/1000188202-500x500.jpg",
+      "description": "A Georg Fischer ball valve with an orange handle.",
+      "imageHint": "industrial valve"
+    },
+    {
+      "id": "product-single-piece-ball-valve",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517110288/FV/EK/FJ/3857361/1000188205-500x500.jpg",
+      "description": "A single piece ball valve.",
+      "imageHint": "metal valve"
+    },
+    {
+      "id": "product-pp-foot-valve",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517109636/SV/WV/BM/3857361/1000188208-500x500.jpeg",
+      "description": "A red PP foot valve.",
+      "imageHint": "foot valve"
+    },
+    {
+      "id": "product-upvc-ball-valve-yellow",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517111044/EO/BM/YL/3857361/1000188212-500x500.jpg",
+      "description": "A UPVC ball valve with a yellow handle.",
+      "imageHint": "UPVC valve"
+    },
+    {
+      "id": "product-upvc-ball-valve-yellow-alt1",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517111168/VL/EA/ST/3857361/1000188212-500x500.jpg",
+      "description": "A UPVC ball valve with a yellow handle.",
+      "imageHint": "UPVC valve"
+    },
+    {
+      "id": "product-upvc-ball-valve-teal",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517108873/OU/BV/JO/3857361/1000188201-500x500.jpg",
+      "description": "A UPVC ball valve with a teal handle.",
+      "imageHint": "UPVC valve"
+    },
+    {
+      "id": "product-union-ball-valve",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517108308/YK/LP/YZ/3857361/1000188202-500x500.jpg",
+      "description": "A dark union ball valve with an orange handle.",
+      "imageHint": "union valve"
+    },
+    {
+      "id": "product-pvc-ball-valve-3-inch",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517108563/IT/OP/TI/3857361/1000188200-1000x1000.jpg",
+      "description": "A 3 inch PVC ball valve.",
+      "imageHint": "PVC valve"
+    },
+    {
+      "id": "product-pvc-ball-valve-3-inch-alt1",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517108703/BP/NT/CP/3857361/1000188200-500x500.jpg",
+      "description": "A 3 inch PVC ball valve alternate view.",
+      "imageHint": "PVC valve"
+    },
+    {
+      "id": "product-pvc-flush-valve",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517134970/NR/YG/SM/3857361/red-pvc-flush-valve-500x500.jpg",
+      "description": "A 2-inch red and grey PVC flush valve.",
+      "imageHint": "flush valve"
+    },
+    {
+      "id": "product-pvc-solid-ball-valve-2-inch-new",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517110031/ZC/PP/WH/3857361/1000188207-500x500.jpg",
+      "description": "A 2-inch solid ball valve with a blue handle.",
+      "imageHint": "PVC valve"
+    },
+    {
+      "id": "product-pvc-solid-ball-valve-2-inch-alt3",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517110151/DP/WU/QU/3857361/1000188207-500x500.jpeg",
+      "description": "A 2-inch solid ball valve with a blue handle.",
+      "imageHint": "PVC valve"
+    },
+    {
+      "id": "product-pvc-solid-ball-valve-1-inch-alt1",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517107123/DQ/EO/NQ/3857361/1000188203-500x500.jpeg",
+      "description": "A 1-inch solid ball valve with an orange handle.",
+      "imageHint": "PVC valve"
+    },
+    {
+      "id": "product-pp-service-saddle",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517133021/ZE/NO/KS/3857361/ffff-500x500.jpg",
+      "description": "A black PP service saddle.",
+      "imageHint": "service saddle"
+    },
+    {
+      "id": "upvc-long-handle",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517129599/RY/JW/XI/3857361/1-inch-white-pvc-ball-valve-500x500.jpg",
+      "description": "A UPVC long handle ball valve.",
+      "imageHint": "long handle"
+    },
+    {
+      "id": "pvc-union-1-5-inch",
+      "imageUrl": "https://5.imimg.com/data5/SELLER/Default/2025/6/517110835/VG/SE/KX/3857361/1000188209-500x500.jpg",
+      "description": "A 1.5 inch PVC union.",
+      "imageHint": "pvc union"
+    }
+  ]
+}
