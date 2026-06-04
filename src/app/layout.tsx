@@ -12,6 +12,7 @@ import 'aos/dist/aos.css';
 import { Preloader } from '@/components/common/Preloader';
 import { cn } from '@/lib/utils';
 import { CustomCursor } from '@/components/common/CustomCursor';
+import { Analytics } from '@vercel/analytics/next';
 
 
 export default function RootLayout({
@@ -58,6 +59,7 @@ export default function RootLayout({
             <Footer />
             <Toaster />
           </div>
+          <Analytics />
         </ThemeProvider>
       </body>
     </html>
